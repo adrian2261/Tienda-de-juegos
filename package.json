@@ -1,0 +1,20 @@
+{
+  "name": "tienda-de-juegos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda de juegos: catálogo académico con Bootstrap, Sass, jQuery y NPM",
+  "scripts": {
+    "scss": "node-sass -o css/ scss/",
+    "dev": "lite-server",
+    "build": "npm run scss && node build.js"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1",
+    "node-sass": "^9.0.0"
+  },
+  "dependencies": {
+    "bootstrap": "4.6.2",
+    "jquery": "^3.6.4",
+    "popper.js": "^1.16.1"
+  }
+}

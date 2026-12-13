@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda de juegos | Tecnología y accesorios para cada partida</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<nav class="navbar navbar-expand-lg navbar-dark site-nav"><div class="container">
+<a class="navbar-brand font-weight-bold" href="#inicio">Tienda de juegos</a>
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav"><div class="navbar-nav ml-auto">
+<a class="nav-item nav-link" href="#productos">Productos</a><a class="nav-item nav-link" href="#nosotros">Nosotros</a></div></div></div></nav>
+<header class="hero" id="inicio"><div class="container"><span class="eyebrow">TIENDA EN LÍNEA</span>
+<h1>Tienda de juegos</h1><p>Tecnología y accesorios para cada partida</p><a href="#productos" class="btn btn-light btn-lg">Ver productos</a></div></header>
+<main><section class="container py-5" id="productos"><div class="section-heading text-center mb-4">
+<span class="eyebrow">CATÁLOGO</span><h2>Favoritos de la comunidad gamer</h2><p>Descubre nuestros accesorios y consulta los detalles de cada uno.</p></div>
+<div class="row">
+        <div class="col-md-4 mb-4"><article class="product-card h-100">
+          <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80" alt="Teclado RGB" class="product-image">
+          <div class="product-content"><h3>Teclado RGB</h3><p>Iluminación personalizable y respuesta rápida para cada partida.</p>
+            <button class="btn btn-outline-primary mt-auto" type="button" data-product="Teclado RGB" data-toggle="modal" data-target="#productModal">Ver detalle</button>
+          </div></article></div>
+        <div class="col-md-4 mb-4"><article class="product-card h-100">
+          <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80" alt="Mouse inalámbrico" class="product-image">
+          <div class="product-content"><h3>Mouse inalámbrico</h3><p>Movimiento fluido y comodidad para largas sesiones.</p>
+            <button class="btn btn-outline-primary mt-auto" type="button" data-product="Mouse inalámbrico" data-toggle="modal" data-target="#productModal">Ver detalle</button>
+          </div></article></div>
+        <div class="col-md-4 mb-4"><article class="product-card h-100">
+          <img src="https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=900&q=80" alt="Auriculares gamer" class="product-image">
+          <div class="product-content"><h3>Auriculares gamer</h3><p>Sonido claro y micrófono integrado para jugar en equipo.</p>
+            <button class="btn btn-outline-primary mt-auto" type="button" data-product="Auriculares gamer" data-toggle="modal" data-target="#productModal">Ver detalle</button>
+          </div></article></div></div></section>
+<section class="about-section py-5" id="nosotros"><div class="container text-center">
+<h2>Todo lo que necesitas para mejorar tu setup</h2><p class="mb-0">Tienda de juegos es un proyecto académico pensado para los amantes de los videojuegos. Aquí reunimos accesorios útiles para crear un espacio cómodo, práctico y listo para jugar.</p>
+</div></section></main>
+<footer class="site-footer py-4"><div class="container d-flex flex-column flex-md-row justify-content-between text-center text-md-left">
+<span><strong>Tienda de juegos</strong> · Proyecto académico</span><span>Contacto: contacto@tiendadejuegos.example</span><span>© 2026</span></div></footer>
+<div class="modal fade" id="productModal" tabindex="-1" role="dialog" aria-labelledby="productModalLabel" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header">
+<h5 class="modal-title" id="productModalLabel">Detalle del producto</h5><button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button></div>
+<div class="modal-body"><p id="modalProductName" class="font-weight-bold mb-2">Producto</p><p>Gracias por tu interés. Esta ventana muestra información del producto seleccionado.</p></div>
+<div class="modal-footer"><button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button></div></div></div></div>
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script><script src="js/app.js"></script>
+</body></html>
